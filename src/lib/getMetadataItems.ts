@@ -9,8 +9,8 @@ export const getMetadataItems = (
       : 'http://localhost:3000'
   const pathname = baseUrl + slug
   const title = templateTitle
-    ? `${templateTitle} | Your Team Name 2025`
-    : 'Your Team Name 2025'
+    ? `${templateTitle} | Best Friends`
+    : 'Best Friends'
   const description = templateDescription
     ? 'Your Description Event or Team'
     : 'Your Description Event or Team'
